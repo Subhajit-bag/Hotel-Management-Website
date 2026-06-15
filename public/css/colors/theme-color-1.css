@@ -1,0 +1,23 @@
+:root,
+[data-bs-theme="light"] {
+  --bs-themecolor: #9fba4f;
+  --bs-themecolor-rgb: 159, 186, 79;
+  --bs-themehovercolor: #829a3c;
+  --bs-themehovercolor-rgb: 130, 154, 60;
+  --bs-link-color: var(--bs-themecolor);
+  --bs-link-color-rgb: var(--bs-themecolor-rgb);
+  --bs-link-hover-color: var(--bs-themehovercolor);
+  --bs-link-hover-color-rgb: var(--bs-themehovercolor-rgb);
+  --bs-primary: var(--bs-themecolor);
+  --bs-primary-rgb: var(--bs-themecolor-rgb);
+  --bs-primary-text-emphasis: #3f4a20;
+  --bs-primary-bg-subtle: #eef5dc;
+  --bs-primary-border-subtle: #dcebb9;
+}
+
+[data-bs-theme="dark"] {
+  --bs-link-color: var(--bs-themecolor);
+  --bs-link-color-rgb: var(--bs-themecolor-rgb);
+  --bs-link-hover-color: var(--bs-themehovercolor);
+  --bs-link-hover-color-rgb: var(--bs-themehovercolor-rgb);
+}
